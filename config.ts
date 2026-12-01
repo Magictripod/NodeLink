@@ -4,7 +4,7 @@ export const config: NodelinkConfig = {
   server: {
   host: '0.0.0.0',
   port: Number(process.env.PORT) || 10000,
-  password: 'ALyaKujou',
+  password: process.env.NODELINK_PASSWORD || 'change-me',
   useBunServer: false,
     cors: false,
     maxBodySize: 1048576,
