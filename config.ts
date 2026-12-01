@@ -2,10 +2,10 @@ import type { NodelinkConfig } from './src/typings/config/config.types.ts'
 
 export const config: NodelinkConfig = {
   server: {
-    host: '0.0.0.0',
-    port: 3000,
-    password: 'youshallnotpass',
-    useBunServer: true,
+  host: '0.0.0.0',
+  port: Number(process.env.PORT) || 10000,
+  password: 'ALyaKujou',
+  useBunServer: false,
     cors: false,
     maxBodySize: 1048576,
     bodyTimeout: 10000,
