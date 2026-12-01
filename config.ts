@@ -481,7 +481,7 @@ export const config: NodelinkConfig = {
       enabled: true,
       allowItag: [],
       targetItag: null,
-      getOAuthToken: true,
+      getOAuthToken: false,
       hl: 'en',
       gl: 'US',
       proxies: [],
@@ -531,7 +531,7 @@ export const config: NodelinkConfig = {
         ],
         settings: {
           TV: {
-            refreshToken: ['1//06l2YfjbeJyNGCgYIARAAGAYSSQF-L9IrzcE6xtvr8_2wjkC7qsVzh1WtdW1O9v_rPPhE3_QpvyajrwM-9QkkYhMmSg_-bQn0MiNf-UJPyuPjgnFqSlclzkn9JEg']
+            refreshToken: ['1//01XM7ryUzSnewCgYIARAAGAESSQF-L9IrQmJXgntht_UpBgOa-cxp-xPKQg-JKvO5H5Lh_njbh2h0xrWboEKLMF3slL4b6JnYfmXozwB4JFJTRS7F_FeueeSlk_Y']
           }
         }
       },
